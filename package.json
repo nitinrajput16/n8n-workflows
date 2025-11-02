@@ -1,0 +1,11 @@
+{
+  "name": "n8n-on-railway",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "n8n start"
+  },
+  "dependencies": {
+    "n8n": "^1.117.3"
+  }
+}
