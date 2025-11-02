@@ -1,9 +1,8 @@
 {
-  "name": "n8n-on-railway",
+  "name": "n8n-render",
   "version": "1.0.0",
-  "main": "index.js",
   "scripts": {
-    "start": "n8n start"
+    "start": "n8n start --tunnel"
   },
   "dependencies": {
     "n8n": "^1.117.3"
